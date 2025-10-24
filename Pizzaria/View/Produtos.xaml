@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Pizzaria.View.Produtos"
+             Title="Produtos"
+             BackgroundColor="#FFD6D6">
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20">
+
+            <Label Text="Cardápio"
+                   FontAttributes="Bold"
+                   FontSize="26"
+                   HorizontalOptions="Center"
+                   TextColor="Black"
+                   Margin="0,10,0,10" />
+
+            <HorizontalStackLayout Spacing="15">
+                <Image Source="imagem1.jpeg"
+                       WidthRequest="90"
+                       HeightRequest="90"
+                       Aspect="AspectFill" />
+                <VerticalStackLayout VerticalOptions="Center">
+                    <Label Text="Pizza de calabresa"
+                           FontSize="16"
+                           TextColor="Black" />
+                    <Label Text="R$ 25,00"
+                           FontSize="14"
+                           TextColor="Black" />
+                </VerticalStackLayout>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="15">
+                <Image Source="imagem2.jpeg"
+                       WidthRequest="90"
+                       HeightRequest="90"
+                       Aspect="AspectFill" />
+                <VerticalStackLayout VerticalOptions="Center">
+                    <Label Text="Pizza quatro queijos"
+                           FontSize="16"
+                           TextColor="Black" />
+                    <Label Text="R$ 38,00"
+                           FontSize="14"
+                           TextColor="Black" />
+                </VerticalStackLayout>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="15">
+                <Image Source="imagem3.jpeg"
+                       WidthRequest="90"
+                       HeightRequest="90"
+                       Aspect="AspectFill" />
+                <VerticalStackLayout VerticalOptions="Center">
+                    <Label Text="Pizza de frango com catupiry"
+                           FontSize="16"
+                           TextColor="Black" />
+                    <Label Text="R$ 43,00"
+                           FontSize="14"
+                           TextColor="Black" />
+                </VerticalStackLayout>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="15">
+                <Image Source="imagem4.jpeg"
+                       WidthRequest="90"
+                       HeightRequest="90"
+                       Aspect="AspectFill" />
+                <VerticalStackLayout VerticalOptions="Center">
+                    <Label Text="Pizza de carne"
+                           FontSize="16"
+                           TextColor="Black" />
+                    <Label Text="R$ 48,00"
+                           FontSize="14"
+                           TextColor="Black" />
+                </VerticalStackLayout>
+            </HorizontalStackLayout>
+
+            <Button Text="Faça o seu pedido"
+                    BackgroundColor="#A0522D"
+                    TextColor="White"
+                    CornerRadius="20"
+                    HeightRequest="45"
+                    WidthRequest="220"
+                    HorizontalOptions="Center"
+                    Margin="0,20,0,20" 
+                    Clicked="Afa"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Pizzaria.MainPage"
+             BackgroundColor="#FFD6D6">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+
+            <Frame Padding="0" CornerRadius="20" HasShadow="False" BackgroundColor="Transparent" HorizontalOptions="Center">
+                <Image Source="logo_pizzaria.jpeg"
+                       WidthRequest="150"
+                       HeightRequest="150"
+                       Aspect="AspectFit" />
+            </Frame>
+
+            <Label Text="Pizzaria La Fornalha"
+                   FontAttributes="Bold"
+                   FontSize="20"
+                   HorizontalOptions="Center"
+                   TextColor="Black" />
+
+            <Label Text="La Fornalha é uma pizzaria lendária da cidade de San Vincenzo, fundada em 1952 por Nonno Giuseppe, um imigrante italiano que trouxe o fogo do forno direto do vulcão Etna. Desde então, o forno nunca se apagou, e sua pizza se tornou famosa pelo sabor e pela tradição."
+                   FontSize="14"
+                   LineBreakMode="WordWrap"
+                   TextColor="Black"
+                   HorizontalTextAlignment="Center" />
+
+            <Button Text="Login"
+                    BackgroundColor="#A0522D"
+                    TextColor="White"
+                    CornerRadius="20"
+                    HeightRequest="45"
+                    WidthRequest="200"
+                    HorizontalOptions="Center" 
+                    Clicked="Logar"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
